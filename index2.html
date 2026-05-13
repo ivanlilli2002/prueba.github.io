@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard Atención al Paciente</title>
+  <link rel="stylesheet" href="styles2.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <div>
+      <h1>Dashboard Atención al Paciente</h1>
+      <p>Seguimiento de feedback, alertas y gestión de casos</p>
+    </div>
+  </header>
+
+  <main class="dashboard">
+
+    <section class="filters">
+      <select>
+        <option>Selecciona un periodo</option>
+      </select>
+
+      <select>
+        <option>Tipo de feedback</option>
+      </select>
+
+      <select>
+        <option>Sede</option>
+      </select>
+
+      <select>
+        <option>Área General</option>
+      </select>
+    </section>
+
+    <section class="kpi-grid">
+      <div class="kpi-card">
+        <span>Nº Casos</span>
+        <strong>596</strong>
+      </div>
+
+      <div class="kpi-card">
+        <span>Status cerrado</span>
+        <strong>95%</strong>
+      </div>
+
+      <div class="kpi-card">
+        <span>Sin alerta</span>
+        <strong>98%</strong>
+      </div>
+
+      <div class="kpi-card">
+        <span>Escaló</span>
+        <strong>83%</strong>
+      </div>
+    </section>
+
+    <section class="content-grid">
+      <article class="card">
+        <h2>Criticidad</h2>
+        <div class="donut purple"></div>
+        <p>Predominan los casos generales sin urgencia clínica.</p>
+      </article>
+
+      <article class="card">
+        <h2>Status SA</h2>
+        <div class="donut green"></div>
+        <p>La mayoría de los casos se encuentran cerrados.</p>
+      </article>
+
+      <article class="card">
+        <h2>Sede</h2>
+        <div class="split-chart">
+          <div style="width: 51%">NC 51%</div>
+          <div style="width: 49%">Cerro 49%</div>
+        </div>
+        <p>Distribución equilibrada entre sedes.</p>
+      </article>
+    </section>
+
+    <section class="table-card">
+      <h2>Servicios con mayor cantidad de casos</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Servicio</th>
+            <th>Cantidad de casos</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Internado</td>
+            <td>99</td>
+          </tr>
+          <tr>
+            <td>Unidad de la mujer</td>
+            <td>58</td>
+          </tr>
+          <tr>
+            <td>Emergencias</td>
+            <td>53</td>
+          </tr>
+          <tr>
+            <td>Traumatología</td>
+            <td>30</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+
+</body>
+</html>
